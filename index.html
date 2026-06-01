@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+pagina web para probar el post
+<script>
+fetch('/reporte', {
+    method: 'POST',
+    headers: {
+        'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ nombre: 'Ana',
+        rol: 'Desarrolladora'
+    })
+})
+then(respuesta => respuesta.json())
+then(datos => alert('Éxito:', datos))
+(error => console.error('Error:', error));
+</script>
+</body>
+</html>

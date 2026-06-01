@@ -1,0 +1,8 @@
+Las APIs actúan como puentes tecnológicos que permiten centralizar la información de diversas fuentes
+ en una sola plataforma organizada. En una comunidad, esto facilita que reportes ciudadanos, alertas de seguridad y 
+ noticias locales fluyan automáticamente hacia aplicaciones móviles o tableros de control comunes. Al estandarizar el formato de 
+ los datos, las APIs evitan el caos de recibir información por canales informales y dispersos. Además, permiten la interoperabilidad 
+ entre diferentes sistemas, como conectar una app vecinal con los servicios de emergencia o bases de datos de servicios públicos. 
+ Esto garantiza que cada alerta llegue a la persona adecuada en el momento justo, optimizando la respuesta ante problemas colectivos. 
+ En última instancia, fomentan una cultura de transparencia y participación ciudadana mediante el acceso eficiente y ordenado a la información 
+ compartida.

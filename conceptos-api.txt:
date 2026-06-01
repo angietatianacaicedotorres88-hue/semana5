@@ -1,0 +1,8 @@
+Funcionamiento: La ruta es un endpoint de tipo POST que recibe
+datos del cliente (un mensaje), los procesa a través del objeto req.body y devuelve 
+una respuesta de éxito en formato JSON.
+Uso comunitario: Es ideal para sistemas de reporte de incidencias 
+(como baches o fallas de luz), buzones de sugerencias digitales o alertas de 
+seguridad vecinal, donde el usuario necesita enviar información específica 
+al servidor y recibir una confirmación 
+inmediata de que su reporte fue escuchado.

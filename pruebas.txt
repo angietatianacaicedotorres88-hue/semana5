@@ -1,0 +1,3 @@
+Ruta 1 sale servidor activo
+Ruta 2 sale Hola comunidad
+Ruta 3 sale un mensaje para juan
